@@ -2,7 +2,7 @@
   "mcpServers": {
     "hackbait": {
       "type": "streamableHttp",
-      "url": "https://api.hackbait.com/mcp",
+      "url": "https://hackbait.com/mcp",
       "disabled": false
     }
   }
