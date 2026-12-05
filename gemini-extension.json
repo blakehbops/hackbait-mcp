@@ -1,0 +1,20 @@
+{
+  "name": "hackbait",
+  "version": "1.0.0",
+  "description": "Check how a website looks to attackers from the outside, and see how to fix it. Remote MCP server with three tools: Surface Scan, Vulnerability Scan, and scan job lookup.",
+  "mcpServers": {
+    "hackbait": {
+      "httpUrl": "https://hackbait.com/mcp"
+    }
+  }
+}
+
+
+
+
+
+
+
+
+
+
