@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "hackbait": {
+      "serverUrl": "https://api.hackbait.com/mcp"
+    }
+  }
+}

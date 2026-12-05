@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "hackbait": {
+      "url": "https://api.hackbait.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${HACKBAIT_API_KEY}"
+      }
+    }
+  }
+}
