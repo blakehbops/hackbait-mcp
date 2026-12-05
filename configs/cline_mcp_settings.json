@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "hackbait": {
+      "type": "streamableHttp",
+      "url": "https://hackbait.com/mcp",
+      "disabled": false
+    }
+  }
+}
