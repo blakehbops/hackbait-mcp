@@ -3,10 +3,10 @@
   "name": "com.hackbait/website-checks",
   "title": "Hackbait",
   "description": "Check how a website looks to attackers from the outside, and see how to fix it.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://hackbait.com/developers?utm_source=mcp_registry&utm_medium=listing&utm_campaign=mcp_listing",
   "repository": {
-    "url": "https://github.com/blakehbops/hackbait-mcp",
+    "url": "https://github.com/hackbait/hackbait-mcp",
     "source": "github"
   },
   "icons": [
